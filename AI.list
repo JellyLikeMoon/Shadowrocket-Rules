@@ -21,13 +21,15 @@ DOMAIN-SUFFIX,app.apple.com
 DOMAIN,apple-carry-relay.cloudflare.com
 DOMAIN-SUFFIX,apple-relay.akamaized.net
 
-# > ChatGPT
+# > OpenAI / ChatGPT / Sora
+DOMAIN-SUFFIX,ai.com
 DOMAIN-SUFFIX,chat.com
 DOMAIN-SUFFIX,chatgpt.com
 DOMAIN-SUFFIX,livekit.cloud
 DOMAIN-SUFFIX,oaistatic.com
 DOMAIN-SUFFIX,oaiusercontent.com
 DOMAIN-SUFFIX,openai.com
+DOMAIN-SUFFIX,openai.org
 DOMAIN-SUFFIX,sora.com
 DOMAIN,api.statsig.com
 DOMAIN,api-iam.intercom.io
@@ -45,29 +47,126 @@ DOMAIN-KEYWORD,openaicom
 IP-CIDR,24.199.123.28/32,no-resolve
 IP-CIDR,64.23.132.171/32,no-resolve
 
-# > Claude
+# > Anthropic / Claude
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,claude.gg
 DOMAIN-SUFFIX,claudeusercontent.com
 DOMAIN-SUFFIX,claudemcpclient.com
 DOMAIN-KEYWORD,claude
 DOMAIN-KEYWORD,anthropic
 DOMAIN,http-intake.logs.us5.datadoghq.com
 
+# > xAI / Grok
+DOMAIN-SUFFIX,x.ai
+DOMAIN-SUFFIX,grok.com
+
 # > Microsoft Copilot
 DOMAIN,copilot.microsoft.com
+DOMAIN-SUFFIX,copilot.cloud.microsoft
+DOMAIN,edgeservices.bing.com
 DOMAIN,sydney.bing.com
 DOMAIN,www.bing.com
+
 # > GitHub Copilot
+DOMAIN,copilot.github.com
 DOMAIN-SUFFIX,githubcopilot.com
-
-
-# > OpenRouter
-DOMAIN-SUFFIX,openrouter.ai
 
 # > Perplexity
 DOMAIN-SUFFIX,perplexity.ai
+DOMAIN-SUFFIX,perplexity.com
 DOMAIN-SUFFIX,pplx.ai
 DOMAIN,pplx-res.cloudinary.com
+
+# > AI Coding & Agent Platforms
+# > > Cursor
+DOMAIN-SUFFIX,cursor.com
+DOMAIN-SUFFIX,cursor.sh
+DOMAIN-SUFFIX,cursor-cdn.com
+DOMAIN-SUFFIX,cursorapi.com
+# > > Windsurf / Codeium
+DOMAIN-SUFFIX,windsurf.com
+DOMAIN-SUFFIX,codeium.com
+DOMAIN-SUFFIX,codeiumdata.com
+# > > Augment
+DOMAIN-SUFFIX,augmentcode.com
+# > > Cognition / Devin
+DOMAIN-SUFFIX,cognition.ai
+DOMAIN-SUFFIX,devin.ai
+# > > Manus
+DOMAIN-SUFFIX,manus.im
+# > > Lovable / Bolt / v0 / Replit
+DOMAIN-SUFFIX,lovable.dev
+DOMAIN-SUFFIX,bolt.new
+DOMAIN-SUFFIX,v0.dev
+DOMAIN-SUFFIX,v0.app
+DOMAIN-SUFFIX,replit.com
+# > > Trae / Kiro / Factory / Amp / Zed
+DOMAIN-SUFFIX,trae.ai
+DOMAIN-SUFFIX,kiro.dev
+DOMAIN-SUFFIX,factory.ai
+DOMAIN-SUFFIX,ampcode.com
+DOMAIN-SUFFIX,zed.dev
+
+# > LLM APIs, Aggregators & Open-Weight Platforms
+# > > OpenRouter
+DOMAIN-SUFFIX,openrouter.ai
+# > > Mistral
+DOMAIN-SUFFIX,mistral.ai
+# > > Cohere
+DOMAIN-SUFFIX,cohere.ai
+DOMAIN-SUFFIX,cohere.com
+# > > Meta AI
+DOMAIN-SUFFIX,meta.ai
+# > > Poe
+DOMAIN-SUFFIX,poe.com
+DOMAIN-SUFFIX,poecdn.net
+# > > Groq
+DOMAIN-SUFFIX,groq.com
+# > > Together AI
+DOMAIN-SUFFIX,together.ai
+DOMAIN-SUFFIX,together.xyz
+# > > Fireworks AI
+DOMAIN-SUFFIX,fireworks.ai
+# > > Cerebras / SambaNova
+DOMAIN-SUFFIX,cerebras.ai
+DOMAIN-SUFFIX,sambanova.ai
+# > > Replicate
+DOMAIN-SUFFIX,replicate.com
+DOMAIN-SUFFIX,replicate.delivery
+# > > Hugging Face
+DOMAIN-SUFFIX,huggingface.co
+DOMAIN-SUFFIX,hf.co
+# > > Dify
+DOMAIN-SUFFIX,dify.ai
+
+# > Multimodal / Image / Video / Audio / Voice / Translation AI
+# > > Midjourney
+DOMAIN-SUFFIX,midjourney.com
+# > > Black Forest Labs / Flux
+DOMAIN-SUFFIX,bfl.ai
+DOMAIN-SUFFIX,blackforestlabs.ai
+# > > Ideogram / Recraft / Civitai
+DOMAIN-SUFFIX,ideogram.ai
+DOMAIN-SUFFIX,recraft.ai
+DOMAIN-SUFFIX,civitai.com
+# > > ElevenLabs
+DOMAIN-SUFFIX,elevenlabs.io
+# > > Suno / Udio
+DOMAIN-SUFFIX,suno.com
+DOMAIN-SUFFIX,suno.ai
+DOMAIN-SUFFIX,udio.com
+# > > Runway / Luma / Pika / HeyGen
+DOMAIN-SUFFIX,runwayml.com
+DOMAIN-SUFFIX,lumalabs.ai
+DOMAIN-SUFFIX,pika.art
+DOMAIN-SUFFIX,heygen.com
+# > > Character.AI / Jasper / DeepL / Cici / Monica
+DOMAIN-SUFFIX,character.ai
+DOMAIN-SUFFIX,jasper.ai
+DOMAIN-SUFFIX,deepl.com
+DOMAIN-SUFFIX,ciciai.com
+DOMAIN-SUFFIX,cici.com
+DOMAIN-SUFFIX,monica.im

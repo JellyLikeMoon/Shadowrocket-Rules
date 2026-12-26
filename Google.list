@@ -1,21 +1,31 @@
 # NAME: Google
-# AUTHOR: blackmatrix7
+# AUTHOR: blackmatrix7, JellyLikeMoon
 # REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-12-08 02:06:19
-# DOMAIN: 1
-# DOMAIN-KEYWORD: 5
-# DOMAIN-SUFFIX: 691
+# UPDATED: 2026-12-26
+# DOMAIN: 10
+# DOMAIN-KEYWORD: 7
+# DOMAIN-SUFFIX: 705
 # IP-CIDR: 5
 # USER-AGENT: 3
-# TOTAL: 705
+# TOTAL: 730
 
-# > Google AI (from AI.list)
-# > > AI Studio
+# > Google AI & Ecosystem Supplement
+# > > Google Brand TLDs & Infrastructure
+DOMAIN-SUFFIX,goog
+DOMAIN-SUFFIX,gle
+DOMAIN-SUFFIX,gvt1.com
+DOMAIN-SUFFIX,gvt2.com
+DOMAIN-SUFFIX,firebase.com
+# > > AI Studio / Dev Platforms
+DOMAIN-SUFFIX,ai.studio
+DOMAIN-SUFFIX,firebase.studio
+DOMAIN-SUFFIX,idx.dev
 DOMAIN-SUFFIX,generativeai.google
 DOMAIN-SUFFIX,makersuite.google.com
 DOMAIN,aistudio.google.com
 DOMAIN,alkalicore-pa.clients6.google.com
 DOMAIN,alkalimakersuite-pa.clients6.google.com
+DOMAIN,jules.google
 # > > Antigravity
 DOMAIN,antigravity.google
 DOMAIN,antigravity-unleash.goog
