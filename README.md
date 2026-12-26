@@ -40,18 +40,19 @@
 | 5 | 🤖 AI 服务（ChatGPT、Claude、Grok、Apple Intelligence、Copilot、Cursor、Perplexity、Midjourney 等国外非 Google AI） | 🇺🇸 美国AI | 🇺🇸 美国节点、🇸🇬 新加坡节点、🚀 节点选择、PROXY、DIRECT、REJECT |
 | 6 | 🔒 哔哩哔哩 | DIRECT | 同 🔒 国内服务 |
 | 7 | 🏠 私有网络 / 局域网 | DIRECT | 🚀 节点选择、REJECT |
-| 8 | 📲 电报消息 | 🇸🇬 新加坡节点 | 🇯🇵 日本节点、🇭🇰 香港节点、🇹🇼 台湾节点 |
-| 9 | 🐱 代码托管（GitHub、GitLab、Atlassian） | 🇺🇸 美国节点 | 🇺🇸 美国AI、🇭🇰 香港节点、🇸🇬 新加坡节点、PROXY |
-| 10 | Ⓜ️ 微软服务 | DIRECT | 🇭🇰 香港节点、🇺🇸 美国节点、PROXY |
-| 11 | 🏦 汇丰香港（含 Reward+） | DIRECT | 🇭🇰 香港节点、🚀 节点选择、PROXY、REJECT |
-| 12 | 🏦 香港银行 | DIRECT | 🇭🇰 香港节点、🚀 节点选择、PROXY、REJECT |
-| 13 | 📈 券商服务（富途 / moomoo / 长桥 / 老虎 / 雪盈 / 盈透） | 🇭🇰 香港节点 | DIRECT、🚀 节点选择、PROXY、REJECT |
-| 14 | 🍎 苹果推送（含 TCP 5223） | 🇺🇸 美国节点 | DIRECT |
-| 15 | 🍏 苹果服务 | DIRECT | 🚀 节点选择、🇸🇬 新加坡节点、PROXY、REJECT |
-| 16 | 🔒 国内服务（含豆包、DeepSeek 等国内 AI） | DIRECT | 🚀 节点选择、REJECT |
-| 17 | 🌍 非中国（境外流量） | PROXY | 🚀 节点选择、🇸🇬 新加坡节点、🇭🇰 香港节点、🇺🇸 美国节点、DIRECT |
-| 18 | GEOIP CN | DIRECT | 同 🔒 国内服务 |
-| 19 | 🐟 漏网之鱼（兜底） | PROXY | 🚀 节点选择、🇸🇬 新加坡节点、🇭🇰 香港节点、🇺🇸 美国节点、DIRECT |
+| 8 | 🎵 TikTok（含 TikTok / 海外字节跳动 API 与全部 CDN、CapCut / Lemon8 / Lark 等） | 🇺🇸 美国节点 | PROXY |
+| 9 | 📲 电报消息 | 🇸🇬 新加坡节点 | 🇯🇵 日本节点、🇭🇰 香港节点、🇹🇼 台湾节点 |
+| 10 | 🐱 代码托管（GitHub、GitLab、Atlassian） | 🇺🇸 美国节点 | 🇺🇸 美国AI、🇭🇰 香港节点、🇸🇬 新加坡节点、PROXY |
+| 11 | Ⓜ️ 微软服务 | DIRECT | 🇭🇰 香港节点、🇺🇸 美国节点、PROXY |
+| 12 | 🏦 汇丰香港（含 Reward+） | DIRECT | 🇭🇰 香港节点、🚀 节点选择、PROXY、REJECT |
+| 13 | 🏦 香港银行 | DIRECT | 🇭🇰 香港节点、🚀 节点选择、PROXY、REJECT |
+| 14 | 📈 券商服务（富途 / moomoo / 长桥 / 老虎 / 雪盈 / 盈透） | 🇭🇰 香港节点 | DIRECT、🚀 节点选择、PROXY、REJECT |
+| 15 | 🍎 苹果推送（含 TCP 5223） | 🇺🇸 美国节点 | DIRECT |
+| 16 | 🍏 苹果服务 | DIRECT | 🚀 节点选择、🇸🇬 新加坡节点、PROXY、REJECT |
+| 17 | 🔒 国内服务（含豆包、DeepSeek 等国内 AI） | DIRECT | 🚀 节点选择、REJECT |
+| 18 | 🌍 非中国（境外流量） | PROXY | 🚀 节点选择、🇸🇬 新加坡节点、🇭🇰 香港节点、🇺🇸 美国节点、DIRECT |
+| 19 | GEOIP CN | DIRECT | 同 🔒 国内服务 |
+| 20 | 🐟 漏网之鱼（兜底） | PROXY | 🚀 节点选择、🇸🇬 新加坡节点、🇭🇰 香港节点、🇺🇸 美国节点、DIRECT |
 
 ## Apple 智能与 Siri
 
@@ -65,6 +66,7 @@
 - [iab0x00/ProxyRules](https://github.com/iab0x00/ProxyRules) — AI 服务补充规则参考
 - `Google.list` 基于 blackmatrix7 Google 规则，补充 Google AI、`.goog` / `.gle` 顶级域及开发平台域名
 - `AI.list` 统一维护非 Google 的国外主流 AI 服务规则（含 Apple Intelligence、OpenAI、Anthropic、xAI、Copilot、Cursor、Windsurf、Perplexity、Midjourney、Poe、Mistral、Hugging Face、ElevenLabs、Suno、Runway 等）
+- `TikTok.list` 收录 TikTok 及海外字节跳动全量网站、API、静态/直播 CDN 及海外生态应用（CapCut / Lemon8 / Hypic / Lark / BytePlus 等），不劫持国内抖音/头条/飞书/豆包流量
 - `Mail.list` 收录 Apple、Gmail、Outlook、Yahoo、Yandex 的邮件协议端点
 - `Apple.list` 基于 blackmatrix7 Apple 规则，并配套加载 `Apple_Domain.list`，补充 iCloud Photos / Apple CDN 直连域名
 - `HK_Broker.list` 补充富途 / moomoo / 长桥 / 老虎 / 雪盈 / 盈透 / TradeUP / Schwab 证券域名及交易 IP 段

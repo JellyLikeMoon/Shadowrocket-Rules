@@ -1,0 +1,87 @@
+# NAME: TikTok
+# AUTHOR: JellyLikeMoon
+# DESC: TikTok and overseas ByteDance services, APIs, and CDNs (excluding domestic ByteDance & AI.list services)
+# UPDATED: 2026-12-26
+# DOMAIN: 1
+# DOMAIN-KEYWORD: 2
+# DOMAIN-SUFFIX: 66
+# USER-AGENT: 1
+# TOTAL: 70
+
+# > TikTok Core / Web / App / Shop / Music
+DOMAIN-SUFFIX,tiktok.com
+DOMAIN-SUFFIX,tiktokv.com
+DOMAIN-SUFFIX,tiktokv.us
+DOMAIN-SUFFIX,tiktokv.eu
+DOMAIN-SUFFIX,tiktokw.us
+DOMAIN-SUFFIX,tiktokw.eu
+DOMAIN-SUFFIX,tiktokd.net
+DOMAIN-SUFFIX,tiktokd.org
+DOMAIN-SUFFIX,tiktok-minis.com
+DOMAIN-SUFFIX,tiktokminis.us
+DOMAIN-SUFFIX,tiktok-row.net
+DOMAIN-SUFFIX,tiktokmusic.app
+DOMAIN-SUFFIX,tiktokshop.com
+DOMAIN-SUFFIX,tiktokglobalshop.com
+DOMAIN-SUFFIX,tiktokglobalshopv.com
+DOMAIN-SUFFIX,tik-tokapi.com
+DOMAIN-SUFFIX,musical.ly
+DOMAIN-SUFFIX,ttwebview.com
+DOMAIN-KEYWORD,musical.ly
+DOMAIN-KEYWORD,tiktok
+USER-AGENT,TikTok*
+
+# > TikTok CDN / Static Assets / Live Streaming
+DOMAIN-SUFFIX,tiktokcdn.com
+DOMAIN-SUFFIX,tiktokcdn-us.com
+DOMAIN-SUFFIX,tiktokcdn-eu.com
+DOMAIN-SUFFIX,tiktokcdn-in.com
+DOMAIN-SUFFIX,tiktokeu-cdn.com
+DOMAIN-SUFFIX,tiktokrow-cdn.com
+DOMAIN-SUFFIX,ttcdn-us.com
+DOMAIN-SUFFIX,ttwstatic.com
+DOMAIN-SUFFIX,ttlivecdn.com
+DOMAIN-SUFFIX,muscdn.com
+DOMAIN,p16-tiktokcdn-com.akamaized.net
+
+# > Overseas ByteDance Infrastructure / Gecko / Telemetry / CDN
+DOMAIN-SUFFIX,byteoversea.com
+DOMAIN-SUFFIX,byteoversea.net
+DOMAIN-SUFFIX,byteglb.com
+DOMAIN-SUFFIX,byteintl.com
+DOMAIN-SUFFIX,byteintl.net
+DOMAIN-SUFFIX,byteintlapi.com
+DOMAIN-SUFFIX,byteintlstatic.com
+DOMAIN-SUFFIX,bytegecko-i18n.com
+DOMAIN-SUFFIX,byteeffecttos-g.com
+DOMAIN-SUFFIX,byteicdn.com
+DOMAIN-SUFFIX,ibytedtos.com
+DOMAIN-SUFFIX,ibyteimg.com
+DOMAIN-SUFFIX,ibytedapm.com
+DOMAIN-SUFFIX,ipstatp.com
+DOMAIN-SUFFIX,sgpstatp.com
+DOMAIN-SUFFIX,isnssdk.com
+DOMAIN-SUFFIX,sgsnssdk.com
+DOMAIN-SUFFIX,pitaya-clientai.com
+DOMAIN-SUFFIX,pangle-global.com
+DOMAIN-SUFFIX,pangleglobal.com
+DOMAIN-SUFFIX,byteplus.com
+DOMAIN-SUFFIX,byteplusapi.com
+DOMAIN-SUFFIX,bytepluscdn.com
+
+# > Overseas ByteDance Apps (CapCut / Lemon8 / Hypic / Lark / MarsCode / Resso / Fizzo / Gauth)
+DOMAIN-SUFFIX,capcut.com
+DOMAIN-SUFFIX,capcutapi.com
+DOMAIN-SUFFIX,capcutapi.us
+DOMAIN-SUFFIX,capcutstatic.com
+DOMAIN-SUFFIX,lemon8-app.com
+DOMAIN-SUFFIX,lemon8cdn.com
+DOMAIN-SUFFIX,hypic.com
+DOMAIN-SUFFIX,larksuite.com
+DOMAIN-SUFFIX,larksuitecdn.com
+DOMAIN-SUFFIX,larkoffice.com
+DOMAIN-SUFFIX,marscode.com
+DOMAIN-SUFFIX,resso.app
+DOMAIN-SUFFIX,resso.me
+DOMAIN-SUFFIX,fizzo.org
+DOMAIN-SUFFIX,gauthmath.com
