@@ -35,17 +35,17 @@
 |--------|------|----------|
 | 1 | 🧱 DNS 防泄露（HTTPDNS） | REJECT |
 | 2 | 📧 邮件服务（IMAP / POP3 / SMTP，保留 Gmail 等客户端端点） | PROXY，可切换 DIRECT 或地区节点 |
-| 3 | 🔍 谷歌服务（含 YouTube、Google 翻译、Gemini、AI Studio 等全部 Google 关联域名） | 🇯🇵 日本节点，可手动切新加坡/香港节点 |
+| 3 | 🔍 谷歌服务（含 YouTube、Google 翻译、Gemini、AI Studio 等全部 Google 关联域名） | 🇺🇸 美国节点 |
 | 4 | 🤖 AI 服务（ChatGPT、Claude、Grok、Apple Intelligence、Copilot、Cursor、Perplexity、Midjourney 等国外非 Google AI） | 🇺🇸 美国AI |
 | 5 | 🔒 哔哩哔哩 | DIRECT |
 | 6 | 🏠 私有网络 / 局域网 | DIRECT |
-| 7 | 📲 电报消息 | 节点选择 |
-| 8 | 🐱 代码托管（GitHub、GitLab、Atlassian） | 节点选择 |
-| 9 | Ⓜ️ 微软服务 | 节点选择 |
+| 7 | 📲 电报消息 | 🇸🇬 新加坡节点 |
+| 8 | 🐱 代码托管（GitHub、GitLab、Atlassian） | 🇺🇸 美国节点 |
+| 9 | Ⓜ️ 微软服务 | DIRECT |
 | 10 | 🏦 汇丰香港（含 Reward+） | DIRECT |
 | 11 | 🏦 其他香港银行 | DIRECT |
 | 12 | 📈 券商服务（富途 / moomoo / 长桥 / 老虎 / 雪盈 / 盈透） | 🇭🇰 香港节点 |
-| 13 | 🍎 苹果推送 | 节点选择 |
+| 13 | 🍎 苹果推送 | 🇺🇸 美国节点 |
 | 14 | 🍏 苹果服务 | DIRECT |
 | 15 | 🔒 国内服务（含豆包、DeepSeek 等国内 AI） | DIRECT |
 | 16 | 🌍 非中国（境外流量） | PROXY |
@@ -59,18 +59,18 @@
 | 🧱 DNS 防泄露 | REJECT | 节点选择、DIRECT |
 | 🛡️ WebRTC 防泄露 | REJECT | 节点选择、PROXY、DIRECT |
 | 📧 邮件服务 | PROXY | DIRECT、节点选择、日本节点、新加坡节点、香港节点 |
-| 🔍 谷歌服务 | 🇯🇵 日本节点 | 🇸🇬 新加坡节点、🇭🇰 香港节点、节点选择、PROXY、DIRECT |
+| 🔍 谷歌服务 | 🇺🇸 美国节点 | 🇺🇸 美国AI、🇸🇬 新加坡节点、🇭🇰 香港节点 |
 | 🤖 AI 服务 | 🇺🇸 美国AI | 🇺🇸 美国节点、🇸🇬 新加坡节点、节点选择、PROXY、DIRECT |
-| Ⓜ️ 微软服务 | 🚀 节点选择 | 🇸🇬 新加坡节点、PROXY、DIRECT |
-| 📲 电报消息 | 🚀 节点选择 | 🇸🇬 新加坡节点、PROXY、DIRECT |
-| 🐱 代码托管 | 🚀 节点选择 | 🇸🇬 新加坡节点、PROXY、DIRECT |
-| 🍎 苹果推送 | 🚀 节点选择 | 🇸🇬 新加坡节点、PROXY、DIRECT |
+| Ⓜ️ 微软服务 | DIRECT | 🇭🇰 香港节点、🇺🇸 美国节点、PROXY |
+| 📲 电报消息 | 🇸🇬 新加坡节点 | 🇯🇵 日本节点、🇭🇰 香港节点、🇹🇼 台湾节点 |
+| 🐱 代码托管 | 🇺🇸 美国节点 | 🇺🇸 美国AI、🇭🇰 香港节点、🇸🇬 新加坡节点、PROXY |
+| 🍎 苹果推送 | 🇺🇸 美国节点 | DIRECT |
 | 🍏 苹果服务 | DIRECT | 节点选择、🇸🇬 新加坡节点、PROXY |
 | 🏦 汇丰香港 | DIRECT | 🇭🇰 香港节点、节点选择、PROXY |
 | 🏦 香港银行 | DIRECT | 🇭🇰 香港节点、节点选择、PROXY |
 | 📈 券商服务 | 🇭🇰 香港节点 | DIRECT、节点选择、PROXY |
-| 🌍 非中国 | PROXY | 节点选择、DIRECT、日本节点、新加坡节点 |
-| 🐟 漏网之鱼 | PROXY | 节点选择、DIRECT、日本节点、新加坡节点 |
+| 🌍 非中国 | PROXY | 🚀 节点选择、🇸🇬 新加坡节点、🇭🇰 香港节点、🇺🇸 美国节点、DIRECT |
+| 🐟 漏网之鱼 | PROXY | 🚀 节点选择、🇸🇬 新加坡节点、🇭🇰 香港节点、🇺🇸 美国节点、DIRECT |
 
 ## Apple 智能与 Siri
 
